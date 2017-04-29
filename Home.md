@@ -1,5 +1,3 @@
-Welcome to the `check` wiki!
-
 ### Table of contents
 
 1. What is `check` <sup>_[create]_</sup>
