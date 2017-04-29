@@ -14,6 +14,6 @@ Welcome to the `check` wiki!
     7. Bundle <sup>_[create]_</sup>
     8. Proxy <sup>_[create]_</sup>
 
-[create]: ../../wiki/_new
+[create]: ../wiki/_new
 
-[Installation and usage]: ../../wiki/Installation-and-usage/
+[Installation and usage]: ../wiki/Installation-and-usage/
