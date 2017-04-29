@@ -18,7 +18,7 @@ npm install checkjs --save
 Now you can safely use it in your `index.js`, `main.js` or whatever `.js` file you've got:
 
 ```javascript
-const check = require("checkjs");
+let check = require("checkjs");
 ```
 
 ### 2. Using `<script>` tag
