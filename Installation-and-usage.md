@@ -25,4 +25,13 @@ let check = require("checkjs");
 
 _This feature will be available in the nearest future_
 
+To include `check` as a global variable on your HTML page, <kbd>Ctrl</kbd>+<kbd>C</kbd> and <kbd>Ctrl</kbd>+<kbd>V</kbd> the root folder of `check` in your preferred folder.  
+Now you just simply add the following `<script>` tag to the `<head>` of the document template:
+
+```html
+<script src="path/to/check/index.js"></script>
+```
+
+Voila! You can access the global `check` variable from all of your document!
+
 [Node Package Manager]: https://npmjs.org/
